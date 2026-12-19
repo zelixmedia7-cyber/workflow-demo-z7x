@@ -1,0 +1,7 @@
+name: Hello Workflow
+on: [push]
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello from GitHub Actions"
